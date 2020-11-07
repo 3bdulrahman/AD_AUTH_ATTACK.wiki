@@ -1,6 +1,5 @@
 @@Find SPNa List Powershell Script 
-
-`$search = New-Object DirectoryServices.DirectorySearcher([ADSI]"")
+<pre><code>$search = New-Object DirectoryServices.DirectorySearcher([ADSI]"")
 $search.filter = "(servicePrincipalName=*)"
 
 ## You can use this to filter for OU's:
@@ -20,7 +19,7 @@ foreach( $result in $results ) {
 		$i+=1
 	}
 	Write-host ""
-}`
+}</code></pre>
 
 * Save And Run it on The Victime Machine ( Using on Powershell Env )
 
